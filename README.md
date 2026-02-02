@@ -59,3 +59,19 @@ Feel free to check out the [Strapi GitHub repository](https://github.com/strapi/
 ---
 
 <sub>🤫 Psst! [Strapi is hiring](https://strapi.io/careers).</sub>
+
+# Strapi Local Setup
+
+## Steps Completed
+1. Created Strapi project using CLI
+2. Ran project locally
+3. Opened Admin Panel at http://localhost:1337/admin
+4. Created sample content type: Article
+5. Added a sample article
+6. Explored project folder structure
+
+## Folder Structure
+- api/          → your content types
+- config/       → project configs
+- node_modules/ → dependencies
+- package.json  → scripts & dependencies
